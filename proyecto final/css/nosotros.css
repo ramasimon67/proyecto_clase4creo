@@ -1,0 +1,42 @@
+.headerr {
+     display: flex;
+    background-color: #091540;
+    justify-content: center;
+     ;
+ 
+}
+
+h1 {
+color:#ABD2FA ;
+}
+
+.main {
+     display: flex;
+
+height: 1000px;
+width: 1881px;
+background-color: #001F54  ;
+
+}
+.imagen {
+
+display: flex;
+flex-direction: wrap ;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+
+
+.foter {
+     display: flex;
+     justify-content: center;
+ height: 100px;
+ background-color:#508991 ;
+}
+
+
+
+
+
